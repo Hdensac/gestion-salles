@@ -13,6 +13,8 @@ public class Utilisateur {
     private String nom; // [cite: 13]
     private String email; // [cite: 14]
     private String role; // [cite: 15]
+    private String password; // mot de passe encodé pour Spring Security
+    private boolean enabled = true;
 
     @OneToMany(mappedBy = "utilisateur")
     private List<Reservation> reservations; // Relation 0..* 
@@ -28,4 +30,8 @@ public class Utilisateur {
     public void setEmail(String email) { this.email = email; }
     public String getRole() { return role; }
     public void setRole(String role) { this.role = role; }
+    public String getPassword() { return password; }
+    public void setPassword(String password) { this.password = password; }
+    public boolean isEnabled() { return enabled; }
+    public void setEnabled(boolean enabled) { this.enabled = enabled; }
 }

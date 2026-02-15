@@ -1,0 +1,15 @@
+com\reservation\repository\SalleRepository.class
+com\reservation\config\SecurityConfig.class
+com\reservation\repository\UtilisateurRepository.class
+com\reservation\model\Utilisateur.class
+com\reservation\controller\RegistrationController.class
+com\reservation\controller\UtilisateurController.class
+com\reservation\service\CustomUserDetailsService.class
+com\reservation\controller\SalleController.class
+com\reservation\config\DataLoader.class
+com\reservation\controller\ReservationController.class
+com\reservation\controller\HomeController.class
+com\reservation\model\Reservation.class
+com\reservation\model\Salle.class
+com\reservation\GestionSallesApplication.class
+com\reservation\repository\ReservationRepository.class

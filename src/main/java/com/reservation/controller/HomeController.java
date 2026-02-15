@@ -11,4 +11,9 @@ public class HomeController {
     public String home() {
         return "index"; // Cela cherchera le fichier WEB-INF/jsp/index.jsp
     }
+
+    @GetMapping("/acces-refuse")
+    public String accessDenied() {
+        return "acces-refuse";
+    }
 }
